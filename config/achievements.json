@@ -1,0 +1,224 @@
+{
+  "achievements": [
+    {
+      "id": "first_key",
+      "name": "Key Collector",
+      "description": "Collect your first key",
+      "icon": "key_icon",
+      "type": "COLLECT_KEYS",
+      "requirement": 1,
+      "hidden": false,
+      "points": 10
+    },
+    {
+      "id": "key_master",
+      "name": "Key Master",
+      "description": "Collect 50 keys total",
+      "icon": "key_icon",
+      "type": "COLLECT_KEYS",
+      "requirement": 50,
+      "hidden": false,
+      "points": 50
+    },
+    {
+      "id": "key_hoarder",
+      "name": "Key Hoarder",
+      "description": "Collect 200 keys total",
+      "icon": "key_icon",
+      "type": "COLLECT_KEYS",
+      "requirement": 200,
+      "hidden": false,
+      "points": 100
+    },
+    {
+      "id": "first_level",
+      "name": "Maze Runner",
+      "description": "Complete your first level",
+      "icon": "level_icon",
+      "type": "COMPLETE_LEVELS",
+      "requirement": 1,
+      "hidden": false,
+      "points": 10
+    },
+    {
+      "id": "level_explorer",
+      "name": "Level Explorer",
+      "description": "Complete 3 different levels",
+      "icon": "level_icon",
+      "type": "COMPLETE_LEVELS",
+      "requirement": 3,
+      "hidden": false,
+      "points": 30
+    },
+    {
+      "id": "level_master",
+      "name": "Level Master",
+      "description": "Complete all 5 campaign levels",
+      "icon": "level_icon",
+      "type": "COMPLETE_LEVELS",
+      "requirement": 5,
+      "hidden": false,
+      "points": 100
+    },
+    {
+      "id": "survivor",
+      "name": "Survivor",
+      "description": "Complete a level without taking any damage",
+      "icon": "shield_icon",
+      "type": "NO_DAMAGE_LEVEL",
+      "requirement": 1,
+      "hidden": false,
+      "points": 50
+    },
+    {
+      "id": "untouchable",
+      "name": "Untouchable",
+      "description": "Complete 5 levels without taking damage",
+      "icon": "shield_icon",
+      "type": "NO_DAMAGE_LEVEL",
+      "requirement": 5,
+      "hidden": false,
+      "points": 150
+    },
+    {
+      "id": "speedster",
+      "name": "Speedster",
+      "description": "Complete a level in under 60 seconds",
+      "icon": "speed_icon",
+      "type": "SPEED_RUN",
+      "requirement": 1,
+      "hidden": false,
+      "points": 30
+    },
+    {
+      "id": "lightning_fast",
+      "name": "Lightning Fast",
+      "description": "Complete 3 levels in under 60 seconds each",
+      "icon": "speed_icon",
+      "type": "SPEED_RUN",
+      "requirement": 3,
+      "hidden": false,
+      "points": 75
+    },
+    {
+      "id": "endless_10",
+      "name": "Endless Beginner",
+      "description": "Survive 10 waves in endless mode",
+      "icon": "endless_icon",
+      "type": "ENDLESS_WAVES",
+      "requirement": 10,
+      "hidden": false,
+      "points": 25
+    },
+    {
+      "id": "endless_25",
+      "name": "Endless Survivor",
+      "description": "Survive 25 waves in endless mode",
+      "icon": "endless_icon",
+      "type": "ENDLESS_WAVES",
+      "requirement": 25,
+      "hidden": false,
+      "points": 75
+    },
+    {
+      "id": "endless_50",
+      "name": "Endless Champion",
+      "description": "Survive 50 waves in endless mode",
+      "icon": "endless_icon",
+      "type": "ENDLESS_WAVES",
+      "requirement": 50,
+      "hidden": false,
+      "points": 150
+    },
+    {
+      "id": "endless_100",
+      "name": "Endless Legend",
+      "description": "Survive 100 waves in endless mode",
+      "icon": "endless_icon",
+      "type": "ENDLESS_WAVES",
+      "requirement": 100,
+      "hidden": true,
+      "points": 300
+    },
+    {
+      "id": "score_1000",
+      "name": "Score Hunter",
+      "description": "Reach a score of 1,000",
+      "icon": "score_icon",
+      "type": "REACH_SCORE",
+      "requirement": 1000,
+      "hidden": false,
+      "points": 20
+    },
+    {
+      "id": "score_5000",
+      "name": "Score Collector",
+      "description": "Reach a score of 5,000",
+      "icon": "score_icon",
+      "type": "REACH_SCORE",
+      "requirement": 5000,
+      "hidden": false,
+      "points": 50
+    },
+    {
+      "id": "score_10000",
+      "name": "Score Master",
+      "description": "Reach a score of 10,000",
+      "icon": "score_icon",
+      "type": "REACH_SCORE",
+      "requirement": 10000,
+      "hidden": false,
+      "points": 100
+    },
+    {
+      "id": "score_50000",
+      "name": "Score Legend",
+      "description": "Reach a score of 50,000",
+      "icon": "score_icon",
+      "type": "REACH_SCORE",
+      "requirement": 50000,
+      "hidden": true,
+      "points": 250
+    },
+    {
+      "id": "powerup_collector",
+      "name": "Power-Up Collector",
+      "description": "Collect 25 power-ups",
+      "icon": "powerup_icon",
+      "type": "POWERUPS_COLLECTED",
+      "requirement": 25,
+      "hidden": false,
+      "points": 30
+    },
+    {
+      "id": "powerup_master",
+      "name": "Power-Up Master",
+      "description": "Collect 100 power-ups",
+      "icon": "powerup_icon",
+      "type": "POWERUPS_COLLECTED",
+      "requirement": 100,
+      "hidden": false,
+      "points": 75
+    },
+    {
+      "id": "persistent",
+      "name": "Persistent",
+      "description": "Die 10 times and keep trying",
+      "icon": "death_icon",
+      "type": "DEATHS",
+      "requirement": 10,
+      "hidden": false,
+      "points": 15
+    },
+    {
+      "id": "never_give_up",
+      "name": "Never Give Up",
+      "description": "Die 50 times and still play",
+      "icon": "death_icon",
+      "type": "DEATHS",
+      "requirement": 50,
+      "hidden": false,
+      "points": 40
+    }
+  ]
+}

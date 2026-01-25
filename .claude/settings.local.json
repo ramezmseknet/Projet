@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(ls:*)",
+      "Bash(bash gradlew compileJava:*)",
+      "Bash(cat:*)",
+      "Bash(./gradlew desktop:build:*)",
+      "Bash(./gradlew clean:*)",
+      "Bash(./gradlew compileJava:*)",
+      "WebSearch",
+      "WebFetch(domain:opengameart.org)"
+    ]
+  }
+}

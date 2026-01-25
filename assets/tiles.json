@@ -1,0 +1,54 @@
+{
+  "tileset": {
+    "image_size": { "width": 256, "height": 224 },
+    "tile_size": { "width": 32, "height": 32 },
+    "grid": { "columns": 8, "rows": 7 },
+    "tiles": [
+      {
+        "id": 0,
+        "grid_position": { "col": 0, "row": 3 },
+        "description": "Wall Corner Top-Left: Connects tiles to the right and bottom."
+      },
+      {
+        "id": 1,
+        "grid_position": { "col": 1, "row": 3 },
+        "description": "Wall Edge Top: Horizontal connector; connects tiles to the left, right, and bottom."
+      },
+      {
+        "id": 2,
+        "grid_position": { "col": 2, "row": 3 },
+        "description": "Wall Corner Top-Right: Connects tiles to the left and bottom."
+      },
+      {
+        "id": 3,
+        "grid_position": { "col": 0, "row": 4 },
+        "description": "Wall Edge Left: Vertical connector; connects tiles above, below, and to the right."
+      },
+      {
+        "id": 4,
+        "grid_position": { "col": 1, "row": 4 },
+        "description": "Wall Fill / Center: Interior tile; connects on all four cardinal sides (N, S, E, W)."
+      },
+      {
+        "id": 5,
+        "grid_position": { "col": 2, "row": 4 },
+        "description": "Wall Edge Right: Vertical connector; connects tiles above, below, and to the left."
+      },
+      {
+        "id": 6,
+        "grid_position": { "col": 0, "row": 5 },
+        "description": "Wall Corner Bottom-Left: Connects tiles above and to the right."
+      },
+      {
+        "id": 7,
+        "grid_position": { "col": 1, "row": 5 },
+        "description": "Wall Edge Bottom: Horizontal connector; connects tiles above, left, and right."
+      },
+      {
+        "id": 8,
+        "grid_position": { "col": 2, "row": 5 },
+        "description": "Wall Corner Bottom-Right: Connects tiles above and to the left."
+      }
+    ]
+  }
+}

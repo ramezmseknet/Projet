@@ -1,0 +1,16 @@
+{
+"bindings": {
+	"class": "java.util.HashMap",
+	"PAUSE": 111,
+	"MOVE_UP": 51,
+	"MOVE_DOWN": 47,
+	"INTERACT": 34,
+	"MOVE_LEFT": 29,
+	"MOVE_RIGHT": 32,
+	"CONSOLE": 68,
+	"ATTACK": 62,
+	"RUN": 59,
+	"ZOOM_OUT": 69,
+	"ZOOM_IN": 81
+}
+}
