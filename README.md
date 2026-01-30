@@ -3,8 +3,6 @@
 ## Project Overview
 Maze Runner is a desktop game built with LibGDX. The player navigates a tile-based maze, collects items, avoids enemies, and reaches the exit. The project exists to provide a complete, runnable example of a LibGDX game with screens, assets, saving, achievements, and progression.
 
-## Target Audience
-Junior developers who want to learn how a LibGDX game is structured and how its parts connect.
 
 ## High-Level Architecture
 - `core/` contains all game logic and assets usage
